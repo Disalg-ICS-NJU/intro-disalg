@@ -12,3 +12,7 @@ Introduction to Distributed Algorithms
 讲义在持续写作中。
 
 当前内容请参考“/lecture-notes/disalg-lecture-notes.pdf”
+
+## 链接
+
+* 本科生《算法设计与分析》讲义：[https://github.com/alg-nju/lada](https://github.com/alg-nju/lada)
